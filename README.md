@@ -1,2 +1,0 @@
-# Moehammad-Abdoe
-Penyair Indonesia
