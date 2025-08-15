@@ -1,0 +1,1 @@
+Moehammad Abdoe (lahir di Malang 27 Mei 1999) adalah sastrawan berkebangsaan Indonesia. Namanya dikenal melalui karyanya berupa cerita pendek dan puisi yang tayang di berbagai surat kabar dan majalah nasional, seperti: Kompas, Tempo, Jawa Pos (grup), Kedaulatan Rakyat, Pikiran Rakyat, Suara Merdeka, dan lain-lain.
